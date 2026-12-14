@@ -3,6 +3,14 @@
 #include <algorithm>
 using namespace std;
 
+/*
+عندنا n 
+أحجار، وكل حجر له تكلفة vi.
+
+عندنا نوعين من الاستعلامات (Queries):
+- Type 1: نحسب مجموع أسعار الأحجار من المكان l إلى r بالترتيب الأصلي.
+- Type 2: نرتب الأسعار تصاعدياً، ثم نحسب مجموع الأسعار من المكان l إلى r بعد الترتيب.
+*/
 int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);

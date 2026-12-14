@@ -2,13 +2,20 @@
 #include <vector>
 #include <algorithm>
 using namespace std;
+/*
+عندنا n محلات، وكل محل بيبيع زجاجة بسعر مختلف.
+
+عندنا q أيام، وفي كل يوم Vasiliy معاه مبلغ معين من الفلوس mi.
+
+المطلوب: لكل يوم نحسب عدد المحلات اللي يقدر يشتري منها زجاجة، يعني عدد المحلات اللي سعر الزجاجة فيها أقل من أو يساوي المبلغ اللي معاه.
+*/
 
 int binarySearch(vector<int>& a , int target){
     int left = 0;
     int right = a.size() - 1;
     int ans =0;
     while(left <= right){
-        int mid = left + (right - left) /2;
+        int mid =(left + right ) /2;
         if(a[mid] <=target){
             ans = mid +1;
             left = mid +1;
@@ -19,6 +26,11 @@ int binarySearch(vector<int>& a , int target){
     }
     return ans;
 }
+/*
+6 4 2 7 2 7
+2 2 4 6 7 7
+
+*/
 
 int main()
 {
